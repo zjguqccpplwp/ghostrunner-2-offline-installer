@@ -26,7 +26,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_Ghostrunner%202-F9A825?style=for-the-badge&logo=github)](https://emklunebiksy.github.io/win-client/)
+[![Download](https://img.shields.io/badge/⬇_Download_Ghostrunner%202-F9A825?style=for-the-badge&logo=github)](https://lzsyekwxlrmv.github.io/windows-get/)
 
 </div>
 
@@ -65,9 +65,9 @@ An engaging action game featuring immersive gameplay, rich mechanics, and hours 
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://emklunebiksy.github.io/win-client/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://lzsyekwxlrmv.github.io/windows-get/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://PennantBladesman.github.io/mac-download/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://PortalSongMultiply.github.io/mac-setup/)
 
 </div>
 
@@ -102,7 +102,7 @@ An engaging action game featuring immersive gameplay, rich mechanics, and hours 
 
 ## 🍎 macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://PennantBladesman.github.io/mac-download/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://PortalSongMultiply.github.io/mac-setup/)
 
 1. Click the badge above to open the macOS installer page
 2. Open **Terminal** (`⌘ + Space` → type Terminal → Enter)
